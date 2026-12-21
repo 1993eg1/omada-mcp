@@ -1,0 +1,6 @@
+# never commit real keys
+config.toml
+*.local.toml
+.venv/
+__pycache__/
+*.pyc

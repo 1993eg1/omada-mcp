@@ -1,0 +1,8 @@
+# Copy to ~/.config/omada-mcp/config.toml and run: chmod 600 ~/.config/omada-mcp/config.toml
+# Values below are examples. Keep the quotes around text values.
+[omada]
+url = "https://192.168.1.5:8043"           # the address you open the controller at
+omadac_id = "your-omada-id"                 # Open API page > your app > eye icon (or https://<controller>:8043/api/info)
+client_id = "your-client-id"
+client_secret = "your-client-secret"
+verify_tls = false                          # controllers use a self-signed certificate by default
